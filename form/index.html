@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <title>Практика</title>
+  </head>
+  <body>
+    <form class="form">
+      <fieldset class="form-group">
+        <legend class="form-group-title">Ваши личные данные</legend>
+        <label class="label">
+          Ваше имя
+          <input
+            type="text"
+            class="input"
+            name="name"
+            placeholder="Имя"
+            required
+          />
+        </label>
+        <label class="label">
+          Ваш возраст
+          <input
+            type="number"
+            class="input"
+            name="number"
+            placeholder="Возраст"
+            required
+          />
+        </label>
+        <label class="label">
+          Ваш номер телефена
+          <input
+            type="tel"
+            class="input"
+            name="tel"
+            placeholder="Номер"
+            required
+          />
+        </label>
+        <label class="label">
+          Ваша почта
+          <input
+            type="email"
+            class="input"
+            name="email"
+            placeholder="Почта"
+            required
+          />
+        </label>
+      </fieldset>
+      <fieldset class="form-group">
+        <label class="label"> Ваше сообщение</label>
+        <textarea
+          class="textatrea"
+          name="message"
+          placeholder="Сообщение"
+          required
+        ></textarea>
+        <label class="label">
+          <input type="checkbox" class="checkbox" name="checkbox" required />
+          <span class="checkbox-text">Я принимаю правила</span>
+        </label>
+      </fieldset>
+      <button class="button" type="submit">Отправить</button>
+    </form>
+  </body>
+</html>
