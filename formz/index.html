@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <title>Форма</title>
+  </head>
+  <body>
+    <h1>Форма для зополнения на работу в зоопарк</h1>
+    <p>Пожалуйста заполните форму.Обязательные поля отмечины *</p>
+    <form class="form">
+      <fieldset class="form-group">
+        <legend class="form-title">Контактная информация</legend>
+        <label class="label">
+          Ваше Имя*
+          <input
+            type="text"
+            class="input"
+            name="name"
+            placeholder="Имя"
+            required
+          />
+        </label>
+        <label class="label">
+          Телефон
+          <input type="tel" class="input" name="tel" placeholder="Номер" />
+        </label>
+        <label class="label">
+          Email*
+          <input
+            type="email"
+            class="input"
+            name="mail"
+            placeholder="Email"
+            required
+          />
+        </label>
+      </fieldset>
+      <fieldset class="form-group">
+        <legend class="form-title">Персональная информация</legend>
+        <label class="label">
+          Возраст*
+          <input
+            type="number"
+            class="input"
+            name="number"
+            placeholder="Возраст"
+            required
+          />
+        </label>
+        <label class="label">
+          Пол
+          <select name="gender">
+            <option value="disabled">Не выбрано</option>
+            <option value="boy">Мужчина</option>
+            <option value="girl">Женщина</option>
+          </select>
+        </label>
+        <label class="label">Перечислите личные качества</label>
+        <textarea
+          name="message"
+          class="textarea"
+          placeholder="Расскажите о себе"
+        ></textarea>
+      </fieldset>
+      <fieldset class="form-group">
+        <legend class="form-title">Выберете ваших любимых животных</legend>
+        <label class="label">
+          Зебра
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Слон
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Черепаха
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Обезьяна
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Тигр
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Лев
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Пантера
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+        <label class="label">
+          Жираф
+          <input type="checkbox" class="checkbox" name="checkbox" />
+        </label>
+      </fieldset>
+      <button type="submit" class="button">Отправить</button>
+    </form>
+  </body>
+</html>
